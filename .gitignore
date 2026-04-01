@@ -1,0 +1,9 @@
+# 排除大文件夹和输出结果
+data/
+outputs/
+results/
+
+# 排除 Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
